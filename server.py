@@ -6,7 +6,7 @@ import sys
 from base64 import b64decode
 from json import dumps
 
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 from starlette.requests import Request
 from starlette.responses import JSONResponse, Response
 from tplinkrouterc6u.client.deco import TPLinkDecoClient
@@ -28,7 +28,7 @@ def get_client() -> TPLinkDecoClient:
     return client
 
 
-mcp = FastMCP("deco", host="0.0.0.0", port=int(os.environ.get("MCP_PORT", "8086")))
+mcp = MCPServer("deco")
 
 
 @mcp.custom_route("/health", methods=["GET"])
@@ -145,4 +145,4 @@ def wifi_status() -> str:
 
 
 if __name__ == "__main__":
-    mcp.run(transport="streamable-http")
+    mcp.run(transport="streamable-http", host="0.0.0.0", port=int(os.environ.get("MCP_PORT", "8086")))
