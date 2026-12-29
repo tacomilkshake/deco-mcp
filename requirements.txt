@@ -586,7 +586,7 @@ pydantic-core==2.50.1 \
     --hash=sha256:f77ac30b19221cd9bd3fcfa3d4614eff93140d0572ab730cded17b64adca05f3 \
     --hash=sha256:fe90228920fd8ff2be62622b6bb8a2b11acd65046d50c6b130614b5879605a20
     # via pydantic
-pyjwt==2.15.1 \
+pyjwt[crypto]==2.15.1 \
     --hash=sha256:42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193 \
     --hash=sha256:4f259e80cdfb6b3fc18a7de51fd1ef9ec79652f25019bae68975ca2468a34df8
     # via mcp
@@ -746,9 +746,9 @@ starlette==1.9.0 \
     # via
     #   mcp
     #   sse-starlette
-tplinkrouterc6u==5.47.0 \
-    --hash=sha256:92dfc71b214021297e5952a1f00b4b7730ee193cc6f35e19be5d6744dc725367 \
-    --hash=sha256:c0e5a496c1b8a4f5a3ba00354e8cfc6a73845b3e91625551345f5309ba99e289
+tplinkrouterc6u==5.48.0 \
+    --hash=sha256:6fb44c2226f3e7323954627ab7519df856fc7cdf18c36704e09c0ed716a93e7b \
+    --hash=sha256:7df56e16d10413c661967e9a96d491594788a843506177c0151ea9389829b657
     # via -r requirements.in
 truststore==0.10.5 \
     --hash=sha256:30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd \
